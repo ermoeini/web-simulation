@@ -1,0 +1,1627 @@
+[
+  {
+    "site_id": "bba6e271",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.16,
+      "wallets": 0.26,
+      "memecoins": 0.06,
+      "trading_strategies": 0.41
+    },
+    "embedding": [
+      0.22563308495188936,
+      0.20045511082505085,
+      0.1704126991454779,
+      0.5810290952767926,
+      0.5396597702117373,
+      0.105574804694214,
+      0.33434200244888135,
+      0.35792300898134566
+    ],
+    "content_depth": 0.36,
+    "entity_cohesion": 0.73,
+    "authority_score": 53,
+    "brand_signal_strength": 0.34,
+    "cross_domain_influence": 0.54
+  },
+  {
+    "site_id": "8b6c77f3",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.44,
+      "wallets": 0.25,
+      "memecoins": 0.22,
+      "trading_strategies": 0.09
+    },
+    "embedding": [
+      0.6089582502714511,
+      0.28632633659894535,
+      0.4396908349668887,
+      0.12774716103347689,
+      0.1719223872872787,
+      0.18645235243974373,
+      0.0789106278311051,
+      0.5167117540027484
+    ],
+    "content_depth": 0.67,
+    "entity_cohesion": 0.7,
+    "authority_score": 15,
+    "brand_signal_strength": 0.12,
+    "cross_domain_influence": 0.24
+  },
+  {
+    "site_id": "220fe3b1",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.44,
+      "wallets": 0.13,
+      "memecoins": 0.46,
+      "trading_strategies": 0.12
+    },
+    "embedding": [
+      0.2056643197965384,
+      0.1555319312619013,
+      0.1349628906434547,
+      0.22726385525575898,
+      0.6172680015108861,
+      0.20956738679482384,
+      0.6188662938774913,
+      0.23603897807164534
+    ],
+    "content_depth": 0.75,
+    "entity_cohesion": 0.62,
+    "authority_score": 44,
+    "brand_signal_strength": 0.13,
+    "cross_domain_influence": 0.36
+  },
+  {
+    "site_id": "0e420179",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.17,
+      "wallets": 0.4,
+      "memecoins": 0.22,
+      "trading_strategies": 0.15
+    },
+    "embedding": [
+      0.31799995068784825,
+      0.00016814763981584739,
+      0.530163090367833,
+      0.14683263362925106,
+      0.5598778823712631,
+      0.07834323396505874,
+      0.15128540390078374,
+      0.5037411036355552
+    ],
+    "content_depth": 0.39,
+    "entity_cohesion": 0.57,
+    "authority_score": 31,
+    "brand_signal_strength": 0.0,
+    "cross_domain_influence": 0.29
+  },
+  {
+    "site_id": "1d756f27",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.31,
+      "wallets": 0.34,
+      "memecoins": 0.49,
+      "trading_strategies": 0.43
+    },
+    "embedding": [
+      0.19498246295356572,
+      0.5083107678537572,
+      0.39838176161661387,
+      0.1906526647865165,
+      0.3047670677140909,
+      0.2675475099068022,
+      0.2965042819326562,
+      0.5061285518726966
+    ],
+    "content_depth": 0.48,
+    "entity_cohesion": 0.46,
+    "authority_score": 68,
+    "brand_signal_strength": 0.29,
+    "cross_domain_influence": 0.53
+  },
+  {
+    "site_id": "f7651133",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.06,
+      "wallets": 0.4,
+      "memecoins": 0.19,
+      "trading_strategies": 0.26
+    },
+    "embedding": [
+      0.4683791244471941,
+      0.14730682242367438,
+      0.11793889940660579,
+      0.5583229460479572,
+      0.08707995082554644,
+      0.5315428798859004,
+      0.01788233582965184,
+      0.3779511487543165
+    ],
+    "content_depth": 0.85,
+    "entity_cohesion": 0.67,
+    "authority_score": 16,
+    "brand_signal_strength": 0.12,
+    "cross_domain_influence": 0.5
+  },
+  {
+    "site_id": "8af4cb7b",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.15,
+      "wallets": 0.15,
+      "memecoins": 0.16,
+      "trading_strategies": 0.32
+    },
+    "embedding": [
+      0.5606589407480046,
+      0.23800680860914217,
+      0.2070363283020654,
+      0.4420010787758153,
+      0.40288501430666745,
+      0.14725787261227002,
+      0.44578780416747915,
+      0.08976265479359247
+    ],
+    "content_depth": 0.59,
+    "entity_cohesion": 0.52,
+    "authority_score": 22,
+    "brand_signal_strength": 0.35,
+    "cross_domain_influence": 0.2
+  },
+  {
+    "site_id": "9e8967a4",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.2,
+      "wallets": 0.26,
+      "memecoins": 0.14,
+      "trading_strategies": 0.12
+    },
+    "embedding": [
+      0.5594993339995324,
+      0.11405223605571077,
+      0.5546439069802851,
+      0.029782294389167255,
+      0.5334598957847309,
+      0.25948141722176055,
+      0.11260582169578626,
+      0.029079145817599693
+    ],
+    "content_depth": 0.83,
+    "entity_cohesion": 0.5,
+    "authority_score": 61,
+    "brand_signal_strength": 0.1,
+    "cross_domain_influence": 0.11
+  },
+  {
+    "site_id": "d0658a12",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.43,
+      "wallets": 0.27,
+      "memecoins": 0.31,
+      "trading_strategies": 0.06
+    },
+    "embedding": [
+      0.1650812239595414,
+      0.4109018272175821,
+      0.3701509444084395,
+      0.18403351263859077,
+      0.05717662582634317,
+      0.1338694454199621,
+      0.5376846261715532,
+      0.5680958284352536
+    ],
+    "content_depth": 0.68,
+    "entity_cohesion": 0.69,
+    "authority_score": 52,
+    "brand_signal_strength": 0.26,
+    "cross_domain_influence": 0.31
+  },
+  {
+    "site_id": "72b5857d",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.28,
+      "wallets": 0.17,
+      "memecoins": 0.35,
+      "trading_strategies": 0.27
+    },
+    "embedding": [
+      0.14041560272071796,
+      0.332640392254399,
+      0.016940142568839127,
+      0.5643468154907768,
+      0.6423479283827191,
+      0.0865190954875584,
+      0.14797421434627228,
+      0.3299496147529662
+    ],
+    "content_depth": 0.46,
+    "entity_cohesion": 0.38,
+    "authority_score": 64,
+    "brand_signal_strength": 0.24,
+    "cross_domain_influence": 0.2
+  },
+  {
+    "site_id": "9b881554",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.31,
+      "wallets": 0.15,
+      "memecoins": 0.38,
+      "trading_strategies": 0.37
+    },
+    "embedding": [
+      0.07115476747500335,
+      0.4366641418453291,
+      0.5022577430145962,
+      0.32408979746314803,
+      0.55641341680502,
+      0.34405275195368373,
+      0.09122562496858243,
+      0.1033154774261419
+    ],
+    "content_depth": 0.66,
+    "entity_cohesion": 0.37,
+    "authority_score": 54,
+    "brand_signal_strength": 0.07,
+    "cross_domain_influence": 0.22
+  },
+  {
+    "site_id": "352eff09",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.41,
+      "wallets": 0.3,
+      "memecoins": 0.45,
+      "trading_strategies": 0.3
+    },
+    "embedding": [
+      0.4567606446016845,
+      0.29028497659556274,
+      0.2637271188749223,
+      0.19958157234180576,
+      0.40005832462760227,
+      0.08733214539762907,
+      0.42758525312038737,
+      0.49720904381140324
+    ],
+    "content_depth": 0.52,
+    "entity_cohesion": 0.89,
+    "authority_score": 55,
+    "brand_signal_strength": 0.01,
+    "cross_domain_influence": 0.25
+  },
+  {
+    "site_id": "afa4b2ab",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.16,
+      "wallets": 0.09,
+      "memecoins": 0.06,
+      "trading_strategies": 0.39
+    },
+    "embedding": [
+      0.5627818447710852,
+      0.47757744037586924,
+      0.376336484238641,
+      0.005434367976252452,
+      0.3082483726968944,
+      0.4432229024246457,
+      0.09089448422270167,
+      0.1175257169710679
+    ],
+    "content_depth": 0.74,
+    "entity_cohesion": 0.57,
+    "authority_score": 70,
+    "brand_signal_strength": 0.34,
+    "cross_domain_influence": 0.56
+  },
+  {
+    "site_id": "d35d92dd",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.41,
+      "wallets": 0.32,
+      "memecoins": 0.07,
+      "trading_strategies": 0.09
+    },
+    "embedding": [
+      0.5637437994561948,
+      0.3993904338777371,
+      0.1829542969038357,
+      0.04141665911762986,
+      0.3996186052051159,
+      0.23460696007328496,
+      0.24542950257707052,
+      0.46100054166721444
+    ],
+    "content_depth": 0.65,
+    "entity_cohesion": 0.89,
+    "authority_score": 54,
+    "brand_signal_strength": 0.36,
+    "cross_domain_influence": 0.5
+  },
+  {
+    "site_id": "cd2ec9aa",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.08,
+      "wallets": 0.31,
+      "memecoins": 0.42,
+      "trading_strategies": 0.27
+    },
+    "embedding": [
+      0.2448497315502592,
+      0.40455829174840763,
+      0.4678098771764127,
+      0.059033067776574515,
+      0.10195081819563818,
+      0.41437189899477606,
+      0.4106802910406202,
+      0.4508812169584654
+    ],
+    "content_depth": 0.55,
+    "entity_cohesion": 0.62,
+    "authority_score": 43,
+    "brand_signal_strength": 0.37,
+    "cross_domain_influence": 0.18
+  },
+  {
+    "site_id": "247cb80c",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.47,
+      "wallets": 0.22,
+      "memecoins": 0.27,
+      "trading_strategies": 0.27
+    },
+    "embedding": [
+      0.17242670467443014,
+      0.21191165418957467,
+      0.49076759016214827,
+      0.022321536011495974,
+      0.3036698791548391,
+      0.45838402916967086,
+      0.3936544620351371,
+      0.47614730349585177
+    ],
+    "content_depth": 0.41,
+    "entity_cohesion": 0.61,
+    "authority_score": 17,
+    "brand_signal_strength": 0.19,
+    "cross_domain_influence": 0.55
+  },
+  {
+    "site_id": "5395318b",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.49,
+      "wallets": 0.06,
+      "memecoins": 0.23,
+      "trading_strategies": 0.38
+    },
+    "embedding": [
+      0.0036219347905572493,
+      0.10324756171297783,
+      0.5656761528319698,
+      0.5496687561986372,
+      0.1744557928850718,
+      0.4554210850681288,
+      0.20265581827972617,
+      0.297134653123035
+    ],
+    "content_depth": 0.64,
+    "entity_cohesion": 0.69,
+    "authority_score": 5,
+    "brand_signal_strength": 0.17,
+    "cross_domain_influence": 0.28
+  },
+  {
+    "site_id": "edaa773d",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.23,
+      "wallets": 0.26,
+      "memecoins": 0.47,
+      "trading_strategies": 0.11
+    },
+    "embedding": [
+      0.36369270388120684,
+      0.1648754825238613,
+      0.025900368854837194,
+      0.53805634482322,
+      0.20351823623254842,
+      0.30043943577772936,
+      0.533215229922416,
+      0.3665599877562984
+    ],
+    "content_depth": 0.63,
+    "entity_cohesion": 0.59,
+    "authority_score": 12,
+    "brand_signal_strength": 0.3,
+    "cross_domain_influence": 0.1
+  },
+  {
+    "site_id": "74785ba1",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.06,
+      "wallets": 0.05,
+      "memecoins": 0.12,
+      "trading_strategies": 0.36
+    },
+    "embedding": [
+      0.31176666238702055,
+      0.20177277878314515,
+      0.3264371127541785,
+      0.2435247891057814,
+      0.7320908900220484,
+      0.22137529591375932,
+      0.13902694954790737,
+      0.30320157796276387
+    ],
+    "content_depth": 0.45,
+    "entity_cohesion": 0.42,
+    "authority_score": 79,
+    "brand_signal_strength": 0.03,
+    "cross_domain_influence": 0.2
+  },
+  {
+    "site_id": "e1343b73",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.09,
+      "wallets": 0.41,
+      "memecoins": 0.4,
+      "trading_strategies": 0.36
+    },
+    "embedding": [
+      0.10876447754219791,
+      0.6661003399599607,
+      0.0055293984793984745,
+      0.49071759022991884,
+      0.22695705160610935,
+      0.2407835551109373,
+      0.3041404783704581,
+      0.31883952649033953
+    ],
+    "content_depth": 0.82,
+    "entity_cohesion": 0.69,
+    "authority_score": 27,
+    "brand_signal_strength": 0.25,
+    "cross_domain_influence": 0.35
+  },
+  {
+    "site_id": "37213ac6",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.4,
+      "wallets": 0.41,
+      "memecoins": 0.36,
+      "trading_strategies": 0.16
+    },
+    "embedding": [
+      0.13885510731714928,
+      0.08882401289454116,
+      0.34802925678486357,
+      0.5311321903544591,
+      0.4444224727177544,
+      0.11271792812203779,
+      0.5600224461528442,
+      0.2139205014125576
+    ],
+    "content_depth": 0.38,
+    "entity_cohesion": 0.87,
+    "authority_score": 40,
+    "brand_signal_strength": 0.24,
+    "cross_domain_influence": 0.16
+  },
+  {
+    "site_id": "80b8f172",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.48,
+      "wallets": 0.38,
+      "memecoins": 0.38,
+      "trading_strategies": 0.28
+    },
+    "embedding": [
+      0.21392690530787437,
+      0.5128030501662514,
+      0.0821332961104728,
+      0.5218076790022379,
+      0.3008890789182372,
+      0.46974105888632006,
+      0.3128543987890746,
+      0.056306337763451106
+    ],
+    "content_depth": 0.49,
+    "entity_cohesion": 0.7,
+    "authority_score": 29,
+    "brand_signal_strength": 0.27,
+    "cross_domain_influence": 0.43
+  },
+  {
+    "site_id": "41305c5a",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.41,
+      "wallets": 0.4,
+      "memecoins": 0.46,
+      "trading_strategies": 0.22
+    },
+    "embedding": [
+      0.4916866183247374,
+      0.13289433381203156,
+      0.5061321573571983,
+      0.034570072592549704,
+      0.5956415834047952,
+      0.2513431993307798,
+      0.16229406410037633,
+      0.19727354561094523
+    ],
+    "content_depth": 0.78,
+    "entity_cohesion": 0.37,
+    "authority_score": 70,
+    "brand_signal_strength": 0.32,
+    "cross_domain_influence": 0.22
+  },
+  {
+    "site_id": "deb961de",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.33,
+      "wallets": 0.37,
+      "memecoins": 0.08,
+      "trading_strategies": 0.16
+    },
+    "embedding": [
+      0.48209932437096276,
+      0.39586387515645627,
+      0.15405711405749062,
+      0.009678589677417799,
+      0.5984888832570145,
+      0.4152500514380598,
+      0.05155922978882797,
+      0.23187251134912784
+    ],
+    "content_depth": 0.75,
+    "entity_cohesion": 0.86,
+    "authority_score": 9,
+    "brand_signal_strength": 0.22,
+    "cross_domain_influence": 0.49
+  },
+  {
+    "site_id": "313aa5b7",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.07,
+      "wallets": 0.48,
+      "memecoins": 0.19,
+      "trading_strategies": 0.4
+    },
+    "embedding": [
+      0.16223170010769872,
+      0.3828669837204282,
+      0.5196053284362278,
+      0.493185270824586,
+      0.18511624810770616,
+      0.21756152755864738,
+      0.47822919301249706,
+      0.05973386746927241
+    ],
+    "content_depth": 0.66,
+    "entity_cohesion": 0.38,
+    "authority_score": 43,
+    "brand_signal_strength": 0.01,
+    "cross_domain_influence": 0.64
+  },
+  {
+    "site_id": "3e0ef7d4",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.33,
+      "wallets": 0.18,
+      "memecoins": 0.32,
+      "trading_strategies": 0.12
+    },
+    "embedding": [
+      0.24798161858231146,
+      0.18533729822145925,
+      0.28509496728044775,
+      0.004442751113376136,
+      0.16196613095556284,
+      0.5686576964205583,
+      0.08758320051419952,
+      0.6823348914131616
+    ],
+    "content_depth": 0.83,
+    "entity_cohesion": 0.58,
+    "authority_score": 12,
+    "brand_signal_strength": 0.15,
+    "cross_domain_influence": 0.32
+  },
+  {
+    "site_id": "e68962b1",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.2,
+      "wallets": 0.08,
+      "memecoins": 0.22,
+      "trading_strategies": 0.45
+    },
+    "embedding": [
+      0.2249242157814336,
+      0.2883953207334816,
+      0.2609408396907214,
+      0.5332548818777547,
+      0.486694640699653,
+      0.30355890645451283,
+      0.32007645300881615,
+      0.2869106594827967
+    ],
+    "content_depth": 0.3,
+    "entity_cohesion": 0.33,
+    "authority_score": 45,
+    "brand_signal_strength": 0.08,
+    "cross_domain_influence": 0.49
+  },
+  {
+    "site_id": "2eecc50e",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.33,
+      "wallets": 0.11,
+      "memecoins": 0.45,
+      "trading_strategies": 0.46
+    },
+    "embedding": [
+      0.4765509756259262,
+      0.12598779809782706,
+      0.20939106462441326,
+      0.49091146946668934,
+      0.48870611959702787,
+      0.30369837739383926,
+      0.2021364524398772,
+      0.3166418045579825
+    ],
+    "content_depth": 0.45,
+    "entity_cohesion": 0.72,
+    "authority_score": 43,
+    "brand_signal_strength": 0.24,
+    "cross_domain_influence": 0.52
+  },
+  {
+    "site_id": "5c1dd240",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.49,
+      "wallets": 0.06,
+      "memecoins": 0.32,
+      "trading_strategies": 0.35
+    },
+    "embedding": [
+      0.03618482476695413,
+      0.02203376189130862,
+      0.3771699344849343,
+      0.4657299255523179,
+      0.4370208264984017,
+      0.6260876061206856,
+      0.22912099672166555,
+      0.05978565287055214
+    ],
+    "content_depth": 0.41,
+    "entity_cohesion": 0.79,
+    "authority_score": 11,
+    "brand_signal_strength": 0.23,
+    "cross_domain_influence": 0.54
+  },
+  {
+    "site_id": "ce8c04b8",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.33,
+      "wallets": 0.27,
+      "memecoins": 0.46,
+      "trading_strategies": 0.13
+    },
+    "embedding": [
+      0.15401740408972775,
+      0.16461989753202327,
+      0.35748339960611736,
+      0.43052706991573353,
+      0.3511018639743875,
+      0.4773953144548227,
+      0.22209342711239666,
+      0.4853109252155735
+    ],
+    "content_depth": 0.57,
+    "entity_cohesion": 0.65,
+    "authority_score": 9,
+    "brand_signal_strength": 0.08,
+    "cross_domain_influence": 0.22
+  },
+  {
+    "site_id": "884a9596",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.45,
+      "wallets": 0.23,
+      "memecoins": 0.4,
+      "trading_strategies": 0.36
+    },
+    "embedding": [
+      0.002174124404386029,
+      0.07529946331485529,
+      0.26003467777773837,
+      0.3174115040441782,
+      0.2474572811530328,
+      0.2017821504687584,
+      0.5865466600305131,
+      0.6164162885782718
+    ],
+    "content_depth": 0.47,
+    "entity_cohesion": 0.5,
+    "authority_score": 72,
+    "brand_signal_strength": 0.24,
+    "cross_domain_influence": 0.5
+  },
+  {
+    "site_id": "d10847a1",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.07,
+      "wallets": 0.15,
+      "memecoins": 0.25,
+      "trading_strategies": 0.23
+    },
+    "embedding": [
+      0.11034890578558854,
+      0.5061623238181749,
+      0.4235822957553131,
+      0.20162079356273785,
+      0.024877105596509706,
+      0.2922827249641353,
+      0.5367031719845208,
+      0.3707446004342241
+    ],
+    "content_depth": 0.38,
+    "entity_cohesion": 0.37,
+    "authority_score": 30,
+    "brand_signal_strength": 0.08,
+    "cross_domain_influence": 0.18
+  },
+  {
+    "site_id": "405c8d6a",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.42,
+      "wallets": 0.05,
+      "memecoins": 0.22,
+      "trading_strategies": 0.12
+    },
+    "embedding": [
+      0.5122002093753206,
+      0.22334556283322995,
+      0.28846263170896314,
+      0.12867735710145486,
+      0.048289458980110826,
+      0.28617512692492186,
+      0.5247503777600376,
+      0.47792061984928
+    ],
+    "content_depth": 0.4,
+    "entity_cohesion": 0.32,
+    "authority_score": 74,
+    "brand_signal_strength": 0.15,
+    "cross_domain_influence": 0.65
+  },
+  {
+    "site_id": "19171a50",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.41,
+      "wallets": 0.39,
+      "memecoins": 0.15,
+      "trading_strategies": 0.18
+    },
+    "embedding": [
+      0.33670635208850663,
+      0.20027924232265576,
+      0.18372062155357655,
+      0.5309308134748457,
+      0.513149106363806,
+      0.3714880989906957,
+      0.15584883374497854,
+      0.3244410424768359
+    ],
+    "content_depth": 0.77,
+    "entity_cohesion": 0.89,
+    "authority_score": 26,
+    "brand_signal_strength": 0.25,
+    "cross_domain_influence": 0.41
+  },
+  {
+    "site_id": "02c96b86",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.2,
+      "wallets": 0.12,
+      "memecoins": 0.31,
+      "trading_strategies": 0.24
+    },
+    "embedding": [
+      0.2628697282787689,
+      0.4622338440279289,
+      0.3206070278114915,
+      0.5115178848119416,
+      0.47890162595978464,
+      0.19982163840922668,
+      0.28507188008432727,
+      0.047524049563593226
+    ],
+    "content_depth": 0.38,
+    "entity_cohesion": 0.58,
+    "authority_score": 22,
+    "brand_signal_strength": 0.35,
+    "cross_domain_influence": 0.27
+  },
+  {
+    "site_id": "25102580",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.34,
+      "wallets": 0.39,
+      "memecoins": 0.12,
+      "trading_strategies": 0.17
+    },
+    "embedding": [
+      0.17091081671292496,
+      0.07803781410986269,
+      0.1081246379858901,
+      0.6102210088379703,
+      0.3828693748737627,
+      0.11813588262845041,
+      0.20350266076177487,
+      0.6153702929252555
+    ],
+    "content_depth": 0.7,
+    "entity_cohesion": 0.54,
+    "authority_score": 69,
+    "brand_signal_strength": 0.4,
+    "cross_domain_influence": 0.69
+  },
+  {
+    "site_id": "21cf24a6",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.09,
+      "wallets": 0.41,
+      "memecoins": 0.3,
+      "trading_strategies": 0.42
+    },
+    "embedding": [
+      0.5128251279801412,
+      0.4300832575401229,
+      0.3309926012688843,
+      0.33478013243605736,
+      0.3771170573635768,
+      0.27024441297829466,
+      0.19945295916834993,
+      0.2745435118621881
+    ],
+    "content_depth": 0.4,
+    "entity_cohesion": 0.49,
+    "authority_score": 13,
+    "brand_signal_strength": 0.24,
+    "cross_domain_influence": 0.6
+  },
+  {
+    "site_id": "b157867c",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.24,
+      "wallets": 0.39,
+      "memecoins": 0.16,
+      "trading_strategies": 0.44
+    },
+    "embedding": [
+      0.5482009103708979,
+      0.3929305498410979,
+      0.19723630575065368,
+      0.18561207354513512,
+      0.05095661776606982,
+      0.6050512426148993,
+      0.18838575665213653,
+      0.25991261286211625
+    ],
+    "content_depth": 0.59,
+    "entity_cohesion": 0.53,
+    "authority_score": 46,
+    "brand_signal_strength": 0.04,
+    "cross_domain_influence": 0.27
+  },
+  {
+    "site_id": "2e412355",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.37,
+      "wallets": 0.22,
+      "memecoins": 0.1,
+      "trading_strategies": 0.49
+    },
+    "embedding": [
+      0.32861924981308654,
+      0.3420970523883659,
+      0.0064037310425674124,
+      0.5168279718494635,
+      0.16210584323528093,
+      0.0534456807732208,
+      0.4993806740548344,
+      0.4788643151440555
+    ],
+    "content_depth": 0.47,
+    "entity_cohesion": 0.69,
+    "authority_score": 18,
+    "brand_signal_strength": 0.28,
+    "cross_domain_influence": 0.18
+  },
+  {
+    "site_id": "77c56b5c",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.34,
+      "wallets": 0.24,
+      "memecoins": 0.18,
+      "trading_strategies": 0.47
+    },
+    "embedding": [
+      0.37291445431449294,
+      0.11141203622255594,
+      0.29675434918279897,
+      0.35691352171906965,
+      0.5668718041671568,
+      0.23033852525878068,
+      0.264924150063955,
+      0.43415144631571384
+    ],
+    "content_depth": 0.55,
+    "entity_cohesion": 0.74,
+    "authority_score": 62,
+    "brand_signal_strength": 0.14,
+    "cross_domain_influence": 0.48
+  },
+  {
+    "site_id": "700b057d",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.19,
+      "wallets": 0.28,
+      "memecoins": 0.28,
+      "trading_strategies": 0.36
+    },
+    "embedding": [
+      0.05374172901530118,
+      0.4201085322370336,
+      0.44680080902945496,
+      0.3206218031106911,
+      0.46851659583847427,
+      0.02874873048440071,
+      0.5422268907854595,
+      0.06202461570506895
+    ],
+    "content_depth": 0.51,
+    "entity_cohesion": 0.32,
+    "authority_score": 40,
+    "brand_signal_strength": 0.17,
+    "cross_domain_influence": 0.48
+  },
+  {
+    "site_id": "3362e17a",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.38,
+      "wallets": 0.18,
+      "memecoins": 0.48,
+      "trading_strategies": 0.28
+    },
+    "embedding": [
+      0.06502277316633952,
+      0.3204379294344811,
+      0.5102770310546604,
+      0.6170843252220731,
+      0.08964510274290234,
+      0.3092628060248317,
+      0.23613452246944266,
+      0.3040996862128457
+    ],
+    "content_depth": 0.37,
+    "entity_cohesion": 0.88,
+    "authority_score": 30,
+    "brand_signal_strength": 0.28,
+    "cross_domain_influence": 0.45
+  },
+  {
+    "site_id": "fb7a5761",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.17,
+      "wallets": 0.18,
+      "memecoins": 0.1,
+      "trading_strategies": 0.25
+    },
+    "embedding": [
+      0.2171533505400438,
+      0.5264416739657745,
+      0.5435591275035682,
+      0.507032166843484,
+      0.11532662311268634,
+      0.13249425381066188,
+      0.22361896802261003,
+      0.2056818971226944
+    ],
+    "content_depth": 0.49,
+    "entity_cohesion": 0.76,
+    "authority_score": 8,
+    "brand_signal_strength": 0.32,
+    "cross_domain_influence": 0.48
+  },
+  {
+    "site_id": "7fc43a85",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.24,
+      "wallets": 0.13,
+      "memecoins": 0.21,
+      "trading_strategies": 0.22
+    },
+    "embedding": [
+      0.5226955041648803,
+      0.2158149185318407,
+      0.0761201494617629,
+      0.2261611151160175,
+      0.28791846935628695,
+      0.19220323917950083,
+      0.4320722287303931,
+      0.562800730927658
+    ],
+    "content_depth": 0.73,
+    "entity_cohesion": 0.47,
+    "authority_score": 37,
+    "brand_signal_strength": 0.08,
+    "cross_domain_influence": 0.14
+  },
+  {
+    "site_id": "e765cd10",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.09,
+      "wallets": 0.38,
+      "memecoins": 0.15,
+      "trading_strategies": 0.06
+    },
+    "embedding": [
+      0.5326102158471678,
+      0.035986481448520874,
+      0.28318750949992666,
+      0.16952379733753267,
+      0.041141382101587534,
+      0.28972409223936213,
+      0.599938307484655,
+      0.4006734480783285
+    ],
+    "content_depth": 0.58,
+    "entity_cohesion": 0.65,
+    "authority_score": 10,
+    "brand_signal_strength": 0.25,
+    "cross_domain_influence": 0.5
+  },
+  {
+    "site_id": "ba896edb",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.4,
+      "wallets": 0.47,
+      "memecoins": 0.28,
+      "trading_strategies": 0.15
+    },
+    "embedding": [
+      0.2880669306184874,
+      0.1581060071497721,
+      0.635994207183453,
+      0.5291812683944648,
+      0.07204598619782612,
+      0.047950530785810824,
+      0.3416522635778108,
+      0.28858679952315186
+    ],
+    "content_depth": 0.39,
+    "entity_cohesion": 0.44,
+    "authority_score": 69,
+    "brand_signal_strength": 0.28,
+    "cross_domain_influence": 0.7
+  },
+  {
+    "site_id": "a6ebcdb4",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.49,
+      "wallets": 0.46,
+      "memecoins": 0.09,
+      "trading_strategies": 0.47
+    },
+    "embedding": [
+      0.2970065038861565,
+      0.45513697488235927,
+      0.40501125506749763,
+      0.4692240439147658,
+      0.4683893169549341,
+      0.19811256299311245,
+      0.2303913174175907,
+      0.09335336967972215
+    ],
+    "content_depth": 0.41,
+    "entity_cohesion": 0.52,
+    "authority_score": 16,
+    "brand_signal_strength": 0.18,
+    "cross_domain_influence": 0.38
+  },
+  {
+    "site_id": "4119b301",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.2,
+      "wallets": 0.05,
+      "memecoins": 0.26,
+      "trading_strategies": 0.1
+    },
+    "embedding": [
+      0.0030856536462074515,
+      0.3399846988565768,
+      0.06268258868821977,
+      0.5701750452666624,
+      0.4852810567818416,
+      0.10625669768534012,
+      0.06424792916058794,
+      0.5517755049290994
+    ],
+    "content_depth": 0.64,
+    "entity_cohesion": 0.77,
+    "authority_score": 28,
+    "brand_signal_strength": 0.0,
+    "cross_domain_influence": 0.14
+  },
+  {
+    "site_id": "e2191e31",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.33,
+      "wallets": 0.09,
+      "memecoins": 0.14,
+      "trading_strategies": 0.14
+    },
+    "embedding": [
+      0.6847680388068076,
+      0.31723491297357875,
+      0.4846484079811518,
+      0.2501543163463875,
+      0.19431989345578055,
+      0.06737010249287739,
+      0.27518239642624537,
+      0.12234859487739554
+    ],
+    "content_depth": 0.37,
+    "entity_cohesion": 0.76,
+    "authority_score": 18,
+    "brand_signal_strength": 0.21,
+    "cross_domain_influence": 0.33
+  },
+  {
+    "site_id": "7da7b0f2",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.26,
+      "wallets": 0.15,
+      "memecoins": 0.36,
+      "trading_strategies": 0.41
+    },
+    "embedding": [
+      0.4909954012334573,
+      0.08609641921168579,
+      0.25272888739408167,
+      0.28946001584738973,
+      0.5219348346247329,
+      0.1948124840378941,
+      0.3640082817847321,
+      0.40122565537246685
+    ],
+    "content_depth": 0.54,
+    "entity_cohesion": 0.73,
+    "authority_score": 27,
+    "brand_signal_strength": 0.16,
+    "cross_domain_influence": 0.55
+  },
+  {
+    "site_id": "15f0196c",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.41,
+      "wallets": 0.24,
+      "memecoins": 0.42,
+      "trading_strategies": 0.28
+    },
+    "embedding": [
+      0.23945840084000716,
+      0.4163585045513849,
+      0.4098532413602994,
+      0.3042150199013115,
+      0.38747397328759836,
+      0.3183191271821498,
+      0.4271069486286356,
+      0.2736700931699219
+    ],
+    "content_depth": 0.82,
+    "entity_cohesion": 0.66,
+    "authority_score": 28,
+    "brand_signal_strength": 0.31,
+    "cross_domain_influence": 0.21
+  },
+  {
+    "site_id": "b958815e",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.13,
+      "wallets": 0.38,
+      "memecoins": 0.16,
+      "trading_strategies": 0.31
+    },
+    "embedding": [
+      0.20137178993332155,
+      0.44682631604143486,
+      0.4299525991585772,
+      0.08462438796053927,
+      0.34756358241979163,
+      0.624512389067926,
+      0.09602304714863781,
+      0.21849148139792662
+    ],
+    "content_depth": 0.81,
+    "entity_cohesion": 0.3,
+    "authority_score": 33,
+    "brand_signal_strength": 0.07,
+    "cross_domain_influence": 0.11
+  },
+  {
+    "site_id": "6393758a",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.39,
+      "wallets": 0.15,
+      "memecoins": 0.07,
+      "trading_strategies": 0.5
+    },
+    "embedding": [
+      0.041199643907465576,
+      0.33391813247576946,
+      0.38292998990774996,
+      0.024203402547285247,
+      0.11778484369262754,
+      0.5715863559090886,
+      0.028207169272059785,
+      0.631031070722121
+    ],
+    "content_depth": 0.83,
+    "entity_cohesion": 0.75,
+    "authority_score": 20,
+    "brand_signal_strength": 0.24,
+    "cross_domain_influence": 0.59
+  },
+  {
+    "site_id": "7391e18f",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.47,
+      "wallets": 0.37,
+      "memecoins": 0.33,
+      "trading_strategies": 0.15
+    },
+    "embedding": [
+      0.2831446725229255,
+      0.4666457866582545,
+      0.19967030038156627,
+      0.31937520381515594,
+      0.24332537990792644,
+      0.16768968394944858,
+      0.5349344365438216,
+      0.4321112501875972
+    ],
+    "content_depth": 0.69,
+    "entity_cohesion": 0.37,
+    "authority_score": 69,
+    "brand_signal_strength": 0.31,
+    "cross_domain_influence": 0.33
+  },
+  {
+    "site_id": "3ce70b82",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.47,
+      "wallets": 0.22,
+      "memecoins": 0.35,
+      "trading_strategies": 0.14
+    },
+    "embedding": [
+      0.285273172276742,
+      0.5709070279946307,
+      0.36938930973600487,
+      0.3330718722992392,
+      0.3773446914937203,
+      0.011656199583012177,
+      0.11468935338862171,
+      0.4354543803125984
+    ],
+    "content_depth": 0.8,
+    "entity_cohesion": 0.61,
+    "authority_score": 19,
+    "brand_signal_strength": 0.21,
+    "cross_domain_influence": 0.58
+  },
+  {
+    "site_id": "04ba1e1c",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.07,
+      "wallets": 0.44,
+      "memecoins": 0.48,
+      "trading_strategies": 0.27
+    },
+    "embedding": [
+      0.3085110303392131,
+      0.2666110108195702,
+      0.28321693488603145,
+      0.11881143545591343,
+      0.5487424549934173,
+      0.4969180319383756,
+      0.13178833080837934,
+      0.4171301321560227
+    ],
+    "content_depth": 0.53,
+    "entity_cohesion": 0.35,
+    "authority_score": 76,
+    "brand_signal_strength": 0.34,
+    "cross_domain_influence": 0.57
+  },
+  {
+    "site_id": "f2af7aa5",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.05,
+      "wallets": 0.45,
+      "memecoins": 0.2,
+      "trading_strategies": 0.09
+    },
+    "embedding": [
+      0.37233475464396726,
+      0.2241866878468819,
+      0.18254114513184042,
+      0.49896433620625663,
+      0.12176294192967484,
+      0.17434902922685463,
+      0.04750760341484121,
+      0.6937865021768078
+    ],
+    "content_depth": 0.53,
+    "entity_cohesion": 0.53,
+    "authority_score": 34,
+    "brand_signal_strength": 0.27,
+    "cross_domain_influence": 0.53
+  },
+  {
+    "site_id": "37240768",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.45,
+      "wallets": 0.11,
+      "memecoins": 0.14,
+      "trading_strategies": 0.3
+    },
+    "embedding": [
+      0.41645890296177124,
+      0.21922939501109776,
+      0.4698130302564044,
+      0.4325685734479862,
+      0.3221485732418808,
+      0.024490563349251395,
+      0.4083836651767889,
+      0.31544237422268456
+    ],
+    "content_depth": 0.32,
+    "entity_cohesion": 0.81,
+    "authority_score": 68,
+    "brand_signal_strength": 0.36,
+    "cross_domain_influence": 0.38
+  },
+  {
+    "site_id": "1f90c31f",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.06,
+      "wallets": 0.5,
+      "memecoins": 0.45,
+      "trading_strategies": 0.05
+    },
+    "embedding": [
+      0.4348287218801635,
+      0.37269421096027705,
+      0.4486210724202257,
+      0.2875159757207186,
+      0.48454631234638396,
+      0.21760694070684858,
+      0.07524657476458979,
+      0.31669661880824246
+    ],
+    "content_depth": 0.34,
+    "entity_cohesion": 0.68,
+    "authority_score": 76,
+    "brand_signal_strength": 0.24,
+    "cross_domain_influence": 0.28
+  },
+  {
+    "site_id": "5ab29c44",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.24,
+      "wallets": 0.48,
+      "memecoins": 0.11,
+      "trading_strategies": 0.43
+    },
+    "embedding": [
+      0.24448368940229157,
+      0.02913913247188216,
+      0.38002965352295853,
+      0.47854367000539566,
+      0.2992690284294793,
+      0.02990238661398804,
+      0.5124986270176926,
+      0.46134705820960886
+    ],
+    "content_depth": 0.74,
+    "entity_cohesion": 0.71,
+    "authority_score": 17,
+    "brand_signal_strength": 0.25,
+    "cross_domain_influence": 0.42
+  },
+  {
+    "site_id": "72d22390",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.38,
+      "wallets": 0.16,
+      "memecoins": 0.28,
+      "trading_strategies": 0.17
+    },
+    "embedding": [
+      0.037815626960913874,
+      0.39313055638238775,
+      0.09659962210731955,
+      0.3656320955972668,
+      0.3481937947609878,
+      0.5354652841634615,
+      0.4156311650380691,
+      0.34682671908128065
+    ],
+    "content_depth": 0.45,
+    "entity_cohesion": 0.46,
+    "authority_score": 36,
+    "brand_signal_strength": 0.29,
+    "cross_domain_influence": 0.22
+  },
+  {
+    "site_id": "3a0405eb",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.38,
+      "wallets": 0.31,
+      "memecoins": 0.49,
+      "trading_strategies": 0.06
+    },
+    "embedding": [
+      0.35938962163718624,
+      0.3536939879486521,
+      0.22580728755973284,
+      0.45997811864619675,
+      0.29512524933969436,
+      0.2652785781710754,
+      0.5119422068059349,
+      0.2522189565763557
+    ],
+    "content_depth": 0.37,
+    "entity_cohesion": 0.87,
+    "authority_score": 52,
+    "brand_signal_strength": 0.01,
+    "cross_domain_influence": 0.16
+  },
+  {
+    "site_id": "1ea35cec",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.49,
+      "wallets": 0.13,
+      "memecoins": 0.38,
+      "trading_strategies": 0.29
+    },
+    "embedding": [
+      0.6897566971949802,
+      0.4275535246214503,
+      0.04850918477286722,
+      0.027526566002039104,
+      0.2788615194248542,
+      0.5079445496979952,
+      0.011658809844426061,
+      0.04914762440270051
+    ],
+    "content_depth": 0.82,
+    "entity_cohesion": 0.39,
+    "authority_score": 68,
+    "brand_signal_strength": 0.11,
+    "cross_domain_influence": 0.49
+  },
+  {
+    "site_id": "bf8c8734",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.42,
+      "wallets": 0.43,
+      "memecoins": 0.1,
+      "trading_strategies": 0.14
+    },
+    "embedding": [
+      0.4815683836333884,
+      0.4715612197423044,
+      0.41627263518390306,
+      0.391658891244939,
+      0.2178467368166228,
+      0.03245050469948552,
+      0.20808505060767157,
+      0.3566969158016515
+    ],
+    "content_depth": 0.9,
+    "entity_cohesion": 0.5,
+    "authority_score": 53,
+    "brand_signal_strength": 0.15,
+    "cross_domain_influence": 0.65
+  },
+  {
+    "site_id": "9dd04df0",
+    "main_topic": "crypto",
+    "subtopics": {
+      "exchange_platforms": 0.3,
+      "wallets": 0.21,
+      "memecoins": 0.4,
+      "trading_strategies": 0.23
+    },
+    "embedding": [
+      0.1269218092679192,
+      0.46253803090083,
+      0.22285077460685995,
+      0.3242906713821036,
+      0.6421732505371393,
+      0.36087883904476065,
+      0.04936639033362435,
+      0.2646988030647406
+    ],
+    "content_depth": 0.84,
+    "entity_cohesion": 0.77,
+    "authority_score": 77,
+    "brand_signal_strength": 0.39,
+    "cross_domain_influence": 0.56
+  }
+]
