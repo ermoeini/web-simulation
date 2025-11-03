@@ -45,8 +45,6 @@ def compute_link_quality(df):
         df["external_links"] = 0
     if "authority_score" not in df.columns:
         df["authority_score"] = 0.5
-    if "link_authority_score" not in df.columns:
-        df["link_authority_score"] = 0.5
 
     df["internal_link_density"] = df["internal_links"] / (df["internal_links"] + df["external_links"] + 1)
     df["link_quality"] = (df["internal_link_density"] * 0.4) + (df["authority_score"] * 0.6)
@@ -67,13 +65,16 @@ def compute_network_penalty(df):
     return df
 
 # -----------------------------
-# Ranking
+# Ranking (UPDATED → added w7 * freshness)
 # -----------------------------
-def rank_sites(df, w1, w2, w3, w4, w5, w6):
+def rank_sites(df, w1, w2, w3, w4, w5, w6, w7):
     df = df.copy()
     df = compute_topical_similarity(df)
     df = compute_link_quality(df)
     df = compute_network_penalty(df)
+
+    if "freshness" not in df.columns:
+        df["freshness"] = 0.1  # fallback if missing
 
     df["rank_score"] = (
         (w1 * df.get("content_depth", 0)) +
@@ -82,6 +83,7 @@ def rank_sites(df, w1, w2, w3, w4, w5, w6):
         (w4 * df.get("brand_signal_strength", 0)) +
         (w5 * df.get("cross_domain_influence", 0)) +
         (w6 * df.get("topical_similarity", 0)) +
+        (w7 * df.get("freshness", 0)) +
         (0.8 * df.get("link_quality", 0))
     ) * df["network_penalty"]
 

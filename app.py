@@ -50,6 +50,8 @@ if not df.empty:
     w4 = st.slider("Brand Signal Weight", 0.0, 3.0, 1.0)
     w5 = st.slider("Cross-Domain Influence Weight", 0.0, 3.0, 1.0)
     w6 = st.slider("Topical Relevance Weight", 0.0, 3.0, 1.0)
+    w7 = st.slider("Freshness Weight", 0.0, 3.0, 1.0)
+
 
     if st.button("Run Ranking Simulation"):
         # Compute Topical Similarity
@@ -63,7 +65,7 @@ if not df.empty:
         if "link_authority_score" not in df.columns:
             df["link_authority_score"] = np.random.rand(len(df))
 
-        ranked_new = rank_sites(df, w1, w2, w3, w4, w5, w6)
+        ranked_new = rank_sites(df, w1, w2, w3, w4, w5, w6, w7)
 
         if st.session_state["previous_ranking"] is not None:
             comparison = compare_rankings(st.session_state["previous_ranking"], ranked_new)
@@ -112,7 +114,7 @@ if not df.empty:
 
     # intent presets
     intent_preset = st.selectbox("Select Query Intent Preset:",
-                                 ["Informational Query", "Transactional Query", "Navigational Query", "Mixed Query"])
+                                ["Informational Query", "Transactional Query", "Navigational Query", "Mixed Query"])
 
     preset_vectors = {
         "Informational Query": {"informational": 0.85, "transactional": 0.05, "navigational": 0.05, "mixed": 0.05},
