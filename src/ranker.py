@@ -72,20 +72,22 @@ def rank_sites(df, w1, w2, w3, w4, w5, w6, w7):
     df = compute_topical_similarity(df)
     df = compute_link_quality(df)
     df = compute_network_penalty(df)
+    df = compute_freshness(df)
+
 
     if "freshness" not in df.columns:
         df["freshness"] = 0.1  # fallback if missing
 
     df["rank_score"] = (
-        (w1 * df.get("content_depth", 0)) +
-        (w2 * df.get("entity_cohesion", 0)) +
-        (w3 * df.get("authority_score", 0)) +
-        (w4 * df.get("brand_signal_strength", 0)) +
-        (w5 * df.get("cross_domain_influence", 0)) +
-        (w6 * df.get("topical_similarity", 0)) +
-        (w7 * df.get("freshness", 0)) +
-        (0.8 * df.get("link_quality", 0))
-    ) * df["network_penalty"]
+    (w1 * df.get("content_depth", 0)) +
+    (w2 * df.get("entity_cohesion", 0)) +
+    (w3 * df.get("authority_score", 0)) +
+    (w4 * df.get("brand_signal_strength", 0)) +
+    (w5 * df.get("cross_domain_influence", 0)) +
+    (w6 * df.get("topical_similarity", 0)) +
+    (0.8 * df.get("link_quality", 0)) +
+    (w7 * df.get("freshness", 0))     
+) * df["network_penalty"]
 
     df = df.sort_values(by="rank_score", ascending=False)
     df["rank"] = range(1, len(df) + 1)
@@ -102,3 +104,11 @@ def compare_rankings(old_df, new_df):
 def compute_domain_shock(df):
     shock = abs(df["rank_change"]).mean()
     return round(shock, 2)
+
+
+def compute_freshness(df, decay_rate=180):
+    if "days_old" not in df.columns:
+        df["days_old"] = np.random.randint(0, 400, size=len(df))  # fallback if needed
+
+    df["freshness"] = np.exp(-(df["days_old"] / decay_rate))
+    return df
